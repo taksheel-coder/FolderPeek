@@ -6,6 +6,8 @@ A small macOS Quick Look extension that lets you press Spacebar on a folder in F
 ![macOS 13+ Universal](https://img.shields.io/badge/macOS-13%2B%20(Apple%20Silicon%20%26%20Intel)-333333?style=flat-square)
 ![MIT License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
+![FolderPeek preview](assets/preview.jpg)
+
 ## What it does
 
 - Shows folder contents right in Quick Look when you press Spacebar on a folder in Finder.
