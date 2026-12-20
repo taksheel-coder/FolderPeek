@@ -1,0 +1,492 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		697AD92D9723945A8CE8D39B /* FolderPeekSettings.swift */ = {isa = PBXBuildFile; fileRef = 4823327948B6807116ED5522 /* FolderPeekSettings.swift */; };
+		7596ECEA5959455C9731B570 /* FolderItem.swift */ = {isa = PBXBuildFile; fileRef = 2F7D576FF6553715E4BE7E43 /* FolderItem.swift */; };
+		4B06F52B5767BB71E09469B7 /* FolderScanner.swift */ = {isa = PBXBuildFile; fileRef = 4F95871246DA1ED1E5368514 /* FolderScanner.swift */; };
+		89D56C7603ABF33DC2612456 /* FolderPeekApp.swift */ = {isa = PBXBuildFile; fileRef = 0E0389FC2814D29252DF6FCB /* FolderPeekApp.swift */; };
+		1E74F7314AEDFB6F94AC3EFA /* ContentView.swift */ = {isa = PBXBuildFile; fileRef = 6718F2EAF22F6F0622DC0E0F /* ContentView.swift */; };
+		0CA8E6A4A9F3FEA4D4856B15 /* ExtensionStatusService.swift */ = {isa = PBXBuildFile; fileRef = 10FBA7B37905D2813DA54FD1 /* ExtensionStatusService.swift */; };
+		7154EC8B2C5EBB2CBD2A8AA0 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = E323BFB8BEDC3BB7F8F56981 /* Assets.xcassets */; };
+		BC956AADE2CB27D0B7D2549E /* FolderPeekExtension.appex */ = {isa = PBXBuildFile; fileRef = 0523E7FCB3DCAFD3A6DEA793 /* FolderPeekExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F3043D6D6E03AD858FB46A6D /* FolderPeekSettings.swift */ = {isa = PBXBuildFile; fileRef = 4823327948B6807116ED5522 /* FolderPeekSettings.swift */; };
+		491F60548F881E41418636E9 /* FolderItem.swift */ = {isa = PBXBuildFile; fileRef = 2F7D576FF6553715E4BE7E43 /* FolderItem.swift */; };
+		896E8ACCAD13E6D674E91D2D /* FolderScanner.swift */ = {isa = PBXBuildFile; fileRef = 4F95871246DA1ED1E5368514 /* FolderScanner.swift */; };
+		67EDA2E84816A7606B5A3221 /* PreviewViewController.swift */ = {isa = PBXBuildFile; fileRef = 6070A4BC5185D5FEDE5ED6C2 /* PreviewViewController.swift */; };
+		386F774256A9716BE3DB9639 /* FolderPreviewViewModel.swift */ = {isa = PBXBuildFile; fileRef = CECE2E6CE94D4B60F534B993 /* FolderPreviewViewModel.swift */; };
+		B8D04485B38AC46FF2776F21 /* ThumbnailLoader.swift */ = {isa = PBXBuildFile; fileRef = C99E3CBBBCA6EC46536B41F0 /* ThumbnailLoader.swift */; };
+		331841AD5E7BAF47CD1C9437 /* FolderPreviewRootView.swift */ = {isa = PBXBuildFile; fileRef = D9CBBD2F77A88B5AFC482067 /* FolderPreviewRootView.swift */; };
+		51510898567EF8E134B5941E /* FolderHeaderView.swift */ = {isa = PBXBuildFile; fileRef = AE3295E6085F45263DC4E22E /* FolderHeaderView.swift */; };
+		9EACD640BF8CAA3FBDF32325 /* FolderListView.swift */ = {isa = PBXBuildFile; fileRef = B1379C63E1A2B0D70553F6CF /* FolderListView.swift */; };
+		1219BF2CD6094507D0D0127C /* FolderGridView.swift */ = {isa = PBXBuildFile; fileRef = 86B706E86F602FD85B2AA229 /* FolderGridView.swift */; };
+		BD85484D4AF37C3650D322E0 /* ItemInspectorStrip.swift */ = {isa = PBXBuildFile; fileRef = E2EA5CEAF31617645CFF5705 /* ItemInspectorStrip.swift */; };
+		545F276C611279F8982294A9 /* ReadmePreviewSection.swift */ = {isa = PBXBuildFile; fileRef = AEA4D2D6939BE6D22254435C /* ReadmePreviewSection.swift */; };
+		A62C2487374E5C9E10090858 /* Quartz.framework */ = {isa = PBXBuildFile; fileRef = 169DC54F1D114E658279976C /* Quartz.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4D8722B9580D86F13BEC29A5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 16EEAF57BAFC2A41CAB7C99A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CAD0AB91402D35CC079C593B;
+			remoteInfo = FolderPeekExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BEC75DAF0147AC9F677AB6E1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BC956AADE2CB27D0B7D2549E /* FolderPeekExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2C955036FDA16968754504B0 /* FolderPeek.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FolderPeek.app; sourceTree = "BUILT_PRODUCTS_DIR"; };
+		0523E7FCB3DCAFD3A6DEA793 /* FolderPeekExtension.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = FolderPeekExtension.appex; sourceTree = "BUILT_PRODUCTS_DIR"; };
+		169DC54F1D114E658279976C /* Quartz.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Quartz.framework; path = System/Library/Frameworks/Quartz.framework; sourceTree = "SDKROOT"; };
+		4823327948B6807116ED5522 /* FolderPeekSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderPeekSettings.swift; sourceTree = "<group>"; };
+		2F7D576FF6553715E4BE7E43 /* FolderItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderItem.swift; sourceTree = "<group>"; };
+		4F95871246DA1ED1E5368514 /* FolderScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderScanner.swift; sourceTree = "<group>"; };
+		0E0389FC2814D29252DF6FCB /* FolderPeekApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderPeekApp.swift; sourceTree = "<group>"; };
+		6718F2EAF22F6F0622DC0E0F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		10FBA7B37905D2813DA54FD1 /* ExtensionStatusService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExtensionStatusService.swift; sourceTree = "<group>"; };
+		E323BFB8BEDC3BB7F8F56981 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6A9EB73C4C77D1E7002DF8E3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		84E56CC5F9FD5C30D44C2A65 /* FolderPeek.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FolderPeek.entitlements; sourceTree = "<group>"; };
+		6070A4BC5185D5FEDE5ED6C2 /* PreviewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewViewController.swift; sourceTree = "<group>"; };
+		CECE2E6CE94D4B60F534B993 /* FolderPreviewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderPreviewViewModel.swift; sourceTree = "<group>"; };
+		C99E3CBBBCA6EC46536B41F0 /* ThumbnailLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailLoader.swift; sourceTree = "<group>"; };
+		6A6A9D3BFD5B49AB11118AED /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B9384586BE0877C5125DE015 /* FolderPeekExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FolderPeekExtension.entitlements; sourceTree = "<group>"; };
+		D9CBBD2F77A88B5AFC482067 /* FolderPreviewRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderPreviewRootView.swift; sourceTree = "<group>"; };
+		AE3295E6085F45263DC4E22E /* FolderHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderHeaderView.swift; sourceTree = "<group>"; };
+		B1379C63E1A2B0D70553F6CF /* FolderListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderListView.swift; sourceTree = "<group>"; };
+		86B706E86F602FD85B2AA229 /* FolderGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderGridView.swift; sourceTree = "<group>"; };
+		E2EA5CEAF31617645CFF5705 /* ItemInspectorStrip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemInspectorStrip.swift; sourceTree = "<group>"; };
+		AEA4D2D6939BE6D22254435C /* ReadmePreviewSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadmePreviewSection.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0E11BAECE2F0F99D25855549 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D51F7C2A4C7BF3FAD579958C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A62C2487374E5C9E10090858 /* Quartz.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18F6DBDF541897A0BF0C3F23 = {
+			isa = PBXGroup;
+			children = (
+				9A77D8E85D38B742B32E19F1 /* FolderPeek */,
+				E076BFD3B4F04CB083F03900 /* FolderPeekExtension */,
+				EEF707E3D772394DBEC49940 /* Shared */,
+				51C870B1D8768D4C4F6C5377 /* Frameworks */,
+				E962EB3E5D42BCC1729EE17F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E962EB3E5D42BCC1729EE17F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2C955036FDA16968754504B0 /* FolderPeek.app */,
+				0523E7FCB3DCAFD3A6DEA793 /* FolderPeekExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		51C870B1D8768D4C4F6C5377 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				169DC54F1D114E658279976C /* Quartz.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		EEF707E3D772394DBEC49940 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				4823327948B6807116ED5522 /* FolderPeekSettings.swift */,
+				2F7D576FF6553715E4BE7E43 /* FolderItem.swift */,
+				4F95871246DA1ED1E5368514 /* FolderScanner.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9A77D8E85D38B742B32E19F1 /* FolderPeek */ = {
+			isa = PBXGroup;
+			children = (
+				0E0389FC2814D29252DF6FCB /* FolderPeekApp.swift */,
+				6718F2EAF22F6F0622DC0E0F /* ContentView.swift */,
+				10FBA7B37905D2813DA54FD1 /* ExtensionStatusService.swift */,
+				E323BFB8BEDC3BB7F8F56981 /* Assets.xcassets */,
+				6A9EB73C4C77D1E7002DF8E3 /* Info.plist */,
+				84E56CC5F9FD5C30D44C2A65 /* FolderPeek.entitlements */,
+			);
+			path = FolderPeek;
+			sourceTree = "<group>";
+		};
+		E076BFD3B4F04CB083F03900 /* FolderPeekExtension */ = {
+			isa = PBXGroup;
+			children = (
+				6070A4BC5185D5FEDE5ED6C2 /* PreviewViewController.swift */,
+				CECE2E6CE94D4B60F534B993 /* FolderPreviewViewModel.swift */,
+				C99E3CBBBCA6EC46536B41F0 /* ThumbnailLoader.swift */,
+				17C52998DBD5AEAF892F1369 /* Views */,
+				6A6A9D3BFD5B49AB11118AED /* Info.plist */,
+				B9384586BE0877C5125DE015 /* FolderPeekExtension.entitlements */,
+			);
+			path = FolderPeekExtension;
+			sourceTree = "<group>";
+		};
+		17C52998DBD5AEAF892F1369 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D9CBBD2F77A88B5AFC482067 /* FolderPreviewRootView.swift */,
+				AE3295E6085F45263DC4E22E /* FolderHeaderView.swift */,
+				B1379C63E1A2B0D70553F6CF /* FolderListView.swift */,
+				86B706E86F602FD85B2AA229 /* FolderGridView.swift */,
+				E2EA5CEAF31617645CFF5705 /* ItemInspectorStrip.swift */,
+				AEA4D2D6939BE6D22254435C /* ReadmePreviewSection.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4463214C206F029C3B6CF93B /* FolderPeek */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 092503440448D307D769FC5B /* Build configuration list for PBXNativeTarget "FolderPeek" */;
+			buildPhases = (
+				19DEBD7C556826355AD3BAB0 /* Sources */,
+				0E11BAECE2F0F99D25855549 /* Frameworks */,
+				A1C095E80DD6ECE2EEB4778A /* Resources */,
+				BEC75DAF0147AC9F677AB6E1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				21254882B7825D3C211AC465 /* PBXTargetDependency */,
+			);
+			name = FolderPeek;
+			productName = FolderPeek;
+			productReference = 2C955036FDA16968754504B0 /* FolderPeek.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CAD0AB91402D35CC079C593B /* FolderPeekExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 660599BE40542EEF4B518D39 /* Build configuration list for PBXNativeTarget "FolderPeekExtension" */;
+			buildPhases = (
+				4CBF1CFC0C31DD77EEEE908C /* Sources */,
+				D51F7C2A4C7BF3FAD579958C /* Frameworks */,
+				421A19B4608C659F40943A50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FolderPeekExtension;
+			productName = FolderPeekExtension;
+			productReference = 0523E7FCB3DCAFD3A6DEA793 /* FolderPeekExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		16EEAF57BAFC2A41CAB7C99A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					4463214C206F029C3B6CF93B = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					CAD0AB91402D35CC079C593B = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 908F1EBBD5A941B474F03772 /* Build configuration list for PBXProject "FolderPeek" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 18F6DBDF541897A0BF0C3F23;
+			productRefGroup = E962EB3E5D42BCC1729EE17F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4463214C206F029C3B6CF93B /* FolderPeek */,
+				CAD0AB91402D35CC079C593B /* FolderPeekExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1C095E80DD6ECE2EEB4778A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7154EC8B2C5EBB2CBD2A8AA0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		421A19B4608C659F40943A50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19DEBD7C556826355AD3BAB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				697AD92D9723945A8CE8D39B /* FolderPeekSettings.swift in Sources */,
+				7596ECEA5959455C9731B570 /* FolderItem.swift in Sources */,
+				4B06F52B5767BB71E09469B7 /* FolderScanner.swift in Sources */,
+				89D56C7603ABF33DC2612456 /* FolderPeekApp.swift in Sources */,
+				1E74F7314AEDFB6F94AC3EFA /* ContentView.swift in Sources */,
+				0CA8E6A4A9F3FEA4D4856B15 /* ExtensionStatusService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CBF1CFC0C31DD77EEEE908C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F3043D6D6E03AD858FB46A6D /* FolderPeekSettings.swift in Sources */,
+				491F60548F881E41418636E9 /* FolderItem.swift in Sources */,
+				896E8ACCAD13E6D674E91D2D /* FolderScanner.swift in Sources */,
+				67EDA2E84816A7606B5A3221 /* PreviewViewController.swift in Sources */,
+				386F774256A9716BE3DB9639 /* FolderPreviewViewModel.swift in Sources */,
+				B8D04485B38AC46FF2776F21 /* ThumbnailLoader.swift in Sources */,
+				331841AD5E7BAF47CD1C9437 /* FolderPreviewRootView.swift in Sources */,
+				51510898567EF8E134B5941E /* FolderHeaderView.swift in Sources */,
+				9EACD640BF8CAA3FBDF32325 /* FolderListView.swift in Sources */,
+				1219BF2CD6094507D0D0127C /* FolderGridView.swift in Sources */,
+				BD85484D4AF37C3650D322E0 /* ItemInspectorStrip.swift in Sources */,
+				545F276C611279F8982294A9 /* ReadmePreviewSection.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		21254882B7825D3C211AC465 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CAD0AB91402D35CC079C593B /* FolderPeekExtension */;
+			targetProxy = 4D8722B9580D86F13BEC29A5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F64BD0253F8E84C28779DEA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CA96A018E4A4736A7CB9AABE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD)";
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A7D5D50E2CCDA79B7F9F20D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FolderPeek/FolderPeek.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FolderPeek/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.folderpeek.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		63677A37EFA635F211C06BFF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FolderPeek/FolderPeek.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FolderPeek/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.folderpeek.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		FA37D8B6440294DBC75C810B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FolderPeekExtension/FolderPeekExtension.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FolderPeekExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.folderpeek.app.extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		85A720C7383E3B5D62CC6E18 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FolderPeekExtension/FolderPeekExtension.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FolderPeekExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.folderpeek.app.extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		908F1EBBD5A941B474F03772 /* Build configuration list for PBXProject "FolderPeek" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F64BD0253F8E84C28779DEA8 /* Debug */,
+				CA96A018E4A4736A7CB9AABE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		092503440448D307D769FC5B /* Build configuration list for PBXNativeTarget "FolderPeek" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7D5D50E2CCDA79B7F9F20D9 /* Debug */,
+				63677A37EFA635F211C06BFF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		660599BE40542EEF4B518D39 /* Build configuration list for PBXNativeTarget "FolderPeekExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA37D8B6440294DBC75C810B /* Debug */,
+				85A720C7383E3B5D62CC6E18 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 16EEAF57BAFC2A41CAB7C99A /* Project object */;
+}
